@@ -12,15 +12,11 @@ This directory contains the formal investigation report.
 
 \- Investigation Scope
 
-\- Scenario
-
 \- Evidence
 
 \- Analysis
 
 \- Verdict
-
-\- Recommended Actions
 
 
 
@@ -29,6 +25,4 @@ This directory contains the formal investigation report.
 
 
 The report documents the investigation process, findings, and conclusions based on the available evidence.
-
-
 
