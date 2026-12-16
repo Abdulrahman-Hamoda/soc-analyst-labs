@@ -14,7 +14,7 @@ This project contains endpoint-focused investigations designed to analyze suspic
 
 \- Suspicious PowerShell Execution
 
-
+\- Persistence Mechanism  
 
 Each investigation includes:
 
